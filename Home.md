@@ -4,7 +4,7 @@ Here I will attempt to define and explain various OOP topics and concepts! I'm a
 
 ### Topics Identified and Examined Here:
    - [Abstraction](https://github.com/aelious/2143-OOP-Nagel/wiki/Abstraction)
-   - [Attributes / Properties](https://github.com/aelious/2143-OOP-Nagel/wiki/Attributes-Properties)
+   - [Attributes / Properties](https://github.com/aelious/2143-OOP-Nagel/wiki/Attributes-and-Properties)
    - [Class](https://github.com/aelious/2143-OOP-Nagel/wiki/Class)
    - [Class Variable](https://github.com/aelious/2143-OOP-Nagel/wiki/Class-Variable)
    - [Composition](https://github.com/aelious/2143-OOP-Nagel/wiki/Composition)
