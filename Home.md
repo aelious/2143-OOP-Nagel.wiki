@@ -1,4 +1,4 @@
-# Welcome to my wiki! :-)
+# Welcome to my OOP Primer! :-)
 
 Here I will attempt to define and explain various OOP topics and concepts! I'm a student so some of it might be inaccurate. If you'd like to add corrections or if you feel I did not sufficiently explain something, please let me know! I won't be offended, I want to learn!
 
@@ -22,3 +22,5 @@ Here I will attempt to define and explain various OOP topics and concepts! I'm a
    - [Public / Private / Protected](https://github.com/aelious/2143-OOP-Nagel/wiki/Public,-Private,-and-Protected)
    - [Static](https://github.com/aelious/2143-OOP-Nagel/wiki/Static)
    - [Virtual](https://github.com/aelious/2143-OOP-Nagel/wiki/Virtual)
+
+### There may be more topics added as my knowledge of OOP increases!
