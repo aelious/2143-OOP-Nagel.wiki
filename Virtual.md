@@ -1,0 +1,1 @@
+Definition and examples for the virtual keyword :-)
