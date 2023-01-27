@@ -10,7 +10,7 @@ A code block to demonstrate abstraction can look as such:
 
 ![image](https://user-images.githubusercontent.com/25186303/215167924-beccbaf9-0ef8-4e5a-93a6-fd0233dbe26b.png)
 
-Note that the properties onOrOff and channel are both private and therefore inaccessible by simply calling them. If we attempted to access these variables using direct member selection through dot notation, we would get an error.
+Note that the properties onOrOff and channel are both private by default and therefore inaccessible by simply calling them. If we attempted to access these variables using direct member selection through dot notation, we would get an error.
 
 ![image](https://user-images.githubusercontent.com/25186303/215167444-18f34eec-2eec-49aa-9cc2-065e52fc4472.png)
 
