@@ -1,7 +1,7 @@
 # Abstraction
 
 ### Definition:
-Abstraction is the intentional obscuring of implementation details deemed nonessential for function to the basic user. For example, let's say you drive a car. You know what functions certain buttons and levers possess. Turning a specific lever flips on the turn indicator, another button controls the radio, etc. You may not have a clear understanding of how they actually function and work, because it is generally nonessential for you to know. The same is true in abstraction, a key concept in [objects](https://github.com/aelious/2143-OOP-Nagel/wiki/Object).
+Abstraction is the intentional obscuring of implementation details deemed nonessential for function to the basic user. For example, let's say you drive a car. You know what functions certain buttons and levers possess. Turning a specific lever flips on the turn indicator, another button controls the radio, etc. You may not have a clear understanding of how they actually function and work because it is generally nonessential for you to know, however you are still able to operate the car. The same is true in abstraction, a key concept in [objects](https://github.com/aelious/2143-OOP-Nagel/wiki/Object).
 
 In code, this can include hiding attributes behind methods via [access modifiers](https://github.com/aelious/2143-OOP-Nagel/wiki/Public,-Private,-and-Protected) (See: [Encapsulation](https://github.com/aelious/2143-OOP-Nagel/wiki/Encapsulation)), layering access to sensitive methods, and extending classes through [inheritance](https://github.com/aelious/2143-OOP-Nagel/wiki/Inheritance).
 
