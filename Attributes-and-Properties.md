@@ -18,6 +18,6 @@ Continuing our example of a cat, in code:
 
 For our cat object instance 'springy':
 
-Properties: Color, Breed, Age
+Properties: Color, Breed, Age (Think of it as the characteristics of Springy, but more broadly of a cat)
 
-Attributes: Color is tuxedo, Breed is domestic short-hair, and Age is 10.
+Attributes: Color is tuxedo, Breed is domestic short-hair, and Age is 10. (The characteristics of Springy specifically)
