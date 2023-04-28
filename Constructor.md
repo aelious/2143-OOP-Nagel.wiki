@@ -1,7 +1,9 @@
 # Constructor
 
 ### Definition:
-We've briefly touched on constructors already, but let's dive into them further! A constructor is the method that is called upon creation of an object. It takes many different forms in programming, but regardless of the appearance or syntax, the functionality is shared across all languages. It's setting the base for your object. You can pass in arguments to an explicitly written constructor and it will take those arguments into account during the creation of your object. This could look like setting a character's name or ensuring that a piece of equipment is turned off upon instantiation. 
+We've briefly touched on constructors already, but let's dive into them further! 
+
+A constructor is the method that is called upon creation of an object. It takes many different forms in programming, but regardless of the appearance or syntax, the functionality is shared across all languages. It's setting the base for your object. You can pass in arguments to an explicitly written constructor and it will take those arguments into account during the creation of your object. This could look like setting a character's name or ensuring that a piece of equipment is turned off upon instantiation. 
 
 You can also overload constructors. This allows for classes to be more flexible in what they can receive to create your object. An overloaded constructor may take different types of parameters or a different amount of parameters. Constructors are also shared between inherited classes in some languages (not c++). 
 
