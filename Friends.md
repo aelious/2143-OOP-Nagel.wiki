@@ -6,7 +6,7 @@ FRIENDS. Seems confusing but it isn't! I have a private collection of pokemon ca
 Okay, it sounds silly but that is exactly what friend does. Friend is a keyword you can tack on before a class that essentially tells the class you're declaring it in that it is alright for the friend class to access the class's private data. It is seen often when overloading the ostream operator. The ostream operator typically wouldn't have access to a class's private data. But when you overwrite it and declare it a 'friend' to whatever class you want to print, it can access all of the data you want it to.
 
 ### Example:
-I'll use a less silly example and show you overloaded an ostream example. First let's define our cat class.
+I'll use a less silly example and show you an overloaded ostream example. First let's define our cat class.
 
 ![image](https://user-images.githubusercontent.com/25186303/235269796-35fea1fc-aea3-43a4-bcb2-e6a45350f613.png)
 
