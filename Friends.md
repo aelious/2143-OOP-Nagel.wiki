@@ -3,7 +3,7 @@
 ### Definition:
 Friend can seem confusing, but it isn't! Picture this: I have a private collection of pokemon cards. I only share my pokemon card collection with my friends! And only I get to decide who is my friend!
 
-Okay, it sounds silly but that is exactly what friend does. Friend is a keyword you can tack on before a class that essentially tells the class you're declaring it in that it is alright for the friend class to access the class's private data. It is seen often when overloading the ostream operator. The ostream operator typically wouldn't have access to a class's private data. But when you overwrite it and declare it a 'friend' to whatever class you want to print, it can access all of the data you want it to.
+Okay, it sounds silly but that is exactly what friend does. Friend is a keyword you can tack on before a separate class or function that essentially tells the class you're declaring it in that it is alright for the friend class/function to access the class's private data. It is seen often when overloading the ostream operator. The ostream operator typically wouldn't have access to a class's private data. But when you overwrite it and declare it a 'friend' to whatever class you want to print, it can access all of the data you want it to.
 
 ### Example:
 I'll use a less silly example and show you an overloaded ostream example. First let's define our cat class.
