@@ -9,6 +9,7 @@ A constructor is used during the creation of an instance of your class. It can b
 
 ### Example:
 A code block showing a class definition:
+
 ![image](https://user-images.githubusercontent.com/25186303/235260323-c8a1ff26-066c-4370-87c5-cdfadda05807.png)
 
 Note that until a class is instantiated, that is, an object is created from it, it does not do anything.
