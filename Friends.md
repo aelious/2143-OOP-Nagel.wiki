@@ -1,7 +1,7 @@
 # Friends
 
 ### Definition:
-Friend can seem confusing, but it isn't! Picture this: I have a private collection of pokemon cards. I only share my pokemon card collection with my friends! I can declare whoever is my friend in my class definition. :-)
+Friend can seem confusing, but it isn't! Picture this: I have a private collection of pokemon cards. I only share my pokemon card collection with my friends! And only I get to decide who is my friend!
 
 Okay, it sounds silly but that is exactly what friend does. Friend is a keyword you can tack on before a class that essentially tells the class you're declaring it in that it is alright for the friend class to access the class's private data. It is seen often when overloading the ostream operator. The ostream operator typically wouldn't have access to a class's private data. But when you overwrite it and declare it a 'friend' to whatever class you want to print, it can access all of the data you want it to.
 
