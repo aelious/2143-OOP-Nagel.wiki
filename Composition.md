@@ -1,7 +1,9 @@
 # Composition
 
 ### Definition:
-Drum roll for composition please. It's one of the coolest features in programming. So far we've learned that classes have attributes and methods. But they may also have attributes that are instances of other classes! Composition represents the "has-a" relationship. 
+Drum roll for composition please. It's one of the coolest features in programming. So far we've learned that classes have attributes and methods. But they may also have attributes that are instances of other classes! 
+
+Composition represents the "has-a" relationship. 
 
 Let's start at the ground and work our way up. Think of a heart. A heart has many different functions, such as pumping blood and... some other stuff (look I'm a CS major not a premed student). A heart can be considered its own class based on its unique functionality. In having a class unique to something like a heart, we allow for other classes to absorb their unique functionality. For example, a human class can create an instance of a heart on its instantiation. And a cat class can also create an instance of a heart upon its instantiation. 
 
