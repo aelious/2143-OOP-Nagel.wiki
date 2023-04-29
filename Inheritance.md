@@ -1,7 +1,7 @@
 # Inheritance
 
 ### Definition:
-Inheritance represents the "is-a" relationship. Depending on how you are structuring a program, inheritance might look pretty different. But let's say we were making a program that used occupations as a same-level class separator! A doctor and a firefighter have a very obvious feature that they both share. They are both humans! They both have all of the functionality of a human plus some additional functionality based on their unique skill set.
+Inheritance represents the "is-a" relationship. Depending on how you are structuring a program, inheritance might look pretty different. But let's say we were making a program that used occupations as a same-level class separator. A doctor and a firefighter have a very obvious feature that they both share. They are both humans! They both have all of the functionality of a human plus some additional functionality based on their unique skill set.
 
 It's awesome in coding, but since few things will share a relationship like this, it is used very sparingly and based on necessity.
 
