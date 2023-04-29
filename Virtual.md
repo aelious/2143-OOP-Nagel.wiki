@@ -3,7 +3,7 @@
 ### Definition:
 The virtual keyword is a function modifier in c++. It is most often used when you are creating an instance of a sub class and using a pointer or reference to point at that subclass. Virtual signals to the compiler that run-time polymorphism will be needed and it will wait for the appropriate information before compiling the code. 
 
-Essentially a pointer to a sub class may erroneously call a super class's constructor if it is not explicitly overridden via the virtual keyword.
+Essentially a pointer to a sub class may erroneously call a super class's methods if it is not explicitly overridden via the virtual keyword.
 
 ### Example:
 Let's start with a class and sub class. We'll use Animal as our super class and Cat as our sub class.
