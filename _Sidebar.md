@@ -1,1 +1,0 @@
-[Next Page](https://github.com/aelious/2143-OOP-Nagel/wiki/Attributes-and-Properties)
