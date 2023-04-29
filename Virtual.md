@@ -18,7 +18,7 @@ Here we create springy, an instance of Cat, and cat, a pointer to an Animal with
 
 ![image](https://user-images.githubusercontent.com/25186303/235282367-c656f82f-716e-4590-af7c-0a1fec9b3ac2.png)
 
-Even though springy is a cat, the pointer to it calling makeSound() produces Animal's makeSound() method output instead of Cat's. We can fix this using the virutal keyword.
+Even though springy is a cat, the pointer to it calling makeSound() produces Animal's makeSound() method output instead of Cat's. We can fix this using the virtual keyword.
 
 ![image](https://user-images.githubusercontent.com/25186303/235282499-417ba1bf-c149-4fc5-acc1-b021c197dc59.png)
 
