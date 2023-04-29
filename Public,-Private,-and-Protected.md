@@ -34,6 +34,7 @@ In changing this, we can see that our program is no longer alright with us direc
 
 ![image](https://user-images.githubusercontent.com/25186303/235280433-5bd21509-e0e0-4884-9cdb-6d27d3cc3c9e.png)
 
+#### Protected:
 Private and public are pretty simple. Let's move onto the **protected** keyword. Protected is specifically used in inheritance, so let's rewrite our animal class as a super class for a sub class called Cat.
 
 ![image](https://user-images.githubusercontent.com/25186303/235280553-b8e028ea-d45c-458e-a984-ba9c704faaf3.png)
@@ -42,7 +43,6 @@ This looks fine and dandy, but if we wrote a method inside Cat to describe our c
 
 ![image](https://user-images.githubusercontent.com/25186303/235280595-d0192e1c-374e-4fe5-9d45-a8243152371b.png)
 
-#### Protected:
 To fix this, we can change the access modifier for name inside Animal to **protected**. This will allow our sub class to access it.
 
 ![image](https://user-images.githubusercontent.com/25186303/235280633-b965caa9-5a01-4ded-8d3e-230defd038ef.png)
