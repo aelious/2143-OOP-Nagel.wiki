@@ -34,6 +34,8 @@ In changing this, we can see that our program is no longer alright with us direc
 
 ![image](https://user-images.githubusercontent.com/25186303/235280433-5bd21509-e0e0-4884-9cdb-6d27d3cc3c9e.png)
 
+We would need to write getters and setters to interact with these attributes now.
+
 #### Protected:
 Private and public are pretty simple. Let's move onto the **protected** keyword. Protected is specifically used in inheritance, so let's rewrite our animal class as a super class for a sub class called Cat.
 
