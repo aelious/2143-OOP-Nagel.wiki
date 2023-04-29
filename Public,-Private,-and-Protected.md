@@ -13,6 +13,8 @@ Only allows access to data members by methods inside the class, friend functions
 Only allows access to data members by methods inside the class and sub classes. (Does not need to be explicitly inherited by sub classes)
 
 ### Example:
+
+#### Public:
 Let's create a class to help us understand the 3 access modifiers. We'll start off with **public** since it's the easiest to understand.
 
 ![image](https://user-images.githubusercontent.com/25186303/235280301-3adc20e9-4ef1-4386-b097-6f6a98332b0e.png)
@@ -23,6 +25,7 @@ In our animal class, we changed the default "private" access modifier to public.
 
 Notice that this produces no errors since the data members are public.
 
+#### Private:
 Let's move onto the **private** access modifier. We'll rewrite our code to leave the attributes private.
 
 ![image](https://user-images.githubusercontent.com/25186303/235280409-6b6d3f28-a56a-4f3d-bb7f-68c2ed129e15.png)
@@ -39,6 +42,7 @@ This looks fine and dandy, but if we wrote a method inside Cat to describe our c
 
 ![image](https://user-images.githubusercontent.com/25186303/235280595-d0192e1c-374e-4fe5-9d45-a8243152371b.png)
 
+#### Protected:
 To fix this, we can change the access modifier for name inside Animal to **protected**. This will allow our sub class to access it.
 
 ![image](https://user-images.githubusercontent.com/25186303/235280633-b965caa9-5a01-4ded-8d3e-230defd038ef.png)
