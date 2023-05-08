@@ -8,6 +8,8 @@ Let's say you're a crazy cat lady. The doctor said you should start keeping trac
 
 ![image](https://user-images.githubusercontent.com/25186303/235281621-a805b01c-6015-4ed3-84c3-9230fe2674c9.png)
 
+** Note: I know why that is now :-) It needs to be defined outside the class otherwise the system might try to overwrite it on each new instantiation. But thankfully, the compiler recognizes that that's a problem and doesn't let you do it!
+
 Now let's make just a couple cats...
 
 ![image](https://user-images.githubusercontent.com/25186303/235281647-291c9ae7-39fe-4946-a0ef-3e24a9286f4d.png)
